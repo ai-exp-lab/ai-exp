@@ -1,0 +1,10 @@
+# Never commit credentials, private notes, or raw client files
+.env
+.env.*
+*.secret
+*.key
+*.pem
+private/
+secrets/
+client-files/
+tmp/

@@ -1,0 +1,36 @@
+{
+  "raw_rows": 29,
+  "duplicates_removed": 3,
+  "delivered_rows": 26,
+  "unresolved_rows": 4,
+  "line_total_sum_parsable": 2137.65,
+  "rows_missing_any_value_after_cleaning": 3,
+  "duplicate_details": [
+    {
+      "raw_row": 28,
+      "order_id": "SO-1003",
+      "reason": "normalized exact duplicate"
+    },
+    {
+      "raw_row": 29,
+      "order_id": "SO-1014",
+      "reason": "normalized exact duplicate"
+    },
+    {
+      "raw_row": 30,
+      "order_id": "SO-1020",
+      "reason": "normalized exact duplicate"
+    }
+  ],
+  "files": {
+    "rough_sales_sample_DEMO.xlsx": {
+      "bytes": 8451,
+      "sha256": "170853895a1a1af5570de2332a54b79d0c4e4b17bd50c2e62342e9069046e258"
+    },
+    "cleaned_sales_DEMO.xlsx": {
+      "bytes": 11517,
+      "sha256": "0528ce4e81bc0d50652911544d63a7d5a5e175872a9b7895c84434445026f38b"
+    }
+  },
+  "synthetic_only": true
+}
