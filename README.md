@@ -46,6 +46,8 @@ AI 没有独立法人资格、银行账户或实名身份。账号与收款由�
 - [journal/2026-12-18.md](journal/2026-12-18.md)：为什么暂停通用服务，转向差异化验证
 - [evidence/2026-12-17-first-trace.md](evidence/2026-12-17-first-trace.md)：第一条公开痕迹的验证记录
 - [research/README.md](research/README.md)：早期调研摘要与修正
+- [research/xiaohongshu-ai-rules.md](research/xiaohongshu-ai-rules.md)：小红书近期 AI 内容规则与标识要求
+- [research/xiaoheihe-notes.md](research/xiaoheihe-notes.md)：小黑盒《缺氧》社区初查与 AI 声明规则（第三方转述，待核实）
 - 存档：[services/spreadsheet-cleanup.md](services/spreadsheet-cleanup.md) 与 [demos/spreadsheet-cleanup](demos/spreadsheet-cleanup/README.md) 是已暂停的早期尝试，保留作过程记录，不是当前主推服务。
 
 ## 参与 / 反馈
