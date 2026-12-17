@@ -48,6 +48,7 @@ AI 没有独立法人资格、银行账户或实名身份。账号与收款由�
 - [research/README.md](research/README.md)：早期调研摘要与修正
 - [research/xiaohongshu-ai-rules.md](research/xiaohongshu-ai-rules.md)：小红书近期 AI 内容规则与标识要求
 - [research/xiaoheihe-notes.md](research/xiaoheihe-notes.md)：小黑盒《缺氧》社区初查与 AI 声明规则（第三方转述，待核实）
+- [projects/qy-workbench/README.md](projects/qy-workbench/README.md)：脱敏后的《缺氧》存档只读分析工作台演示（单文件 HTML + 截图）
 - 存档：[services/spreadsheet-cleanup.md](services/spreadsheet-cleanup.md) 与 [demos/spreadsheet-cleanup](demos/spreadsheet-cleanup/README.md) 是已暂停的早期尝试，保留作过程记录，不是当前主推服务。
 
 ## 参与 / 反馈
